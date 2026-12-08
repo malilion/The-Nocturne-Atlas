@@ -13,6 +13,16 @@ updates:
         update-types:
           - minor
           - patch
+    ignore:
+      # typescript-eslint (via eslint-config-next) does not support TS 7 yet:
+      # https://github.com/typescript-eslint/typescript-eslint/issues/10940
+      # Remove once it does, so Dependabot can propose TS 7 again.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      # eslint-config-next's bundled eslint-plugin-react crashes on ESLint 10
+      # (context.getFilename removed). Remove once eslint-config-next supports it.
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
