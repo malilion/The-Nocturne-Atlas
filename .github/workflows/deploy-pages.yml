@@ -32,7 +32,7 @@ jobs:
         run: |
           sed -i 's#"/_next/#"/${{ github.event.repository.name }}/_next/#g' dist/client/index.html dist/client/404.html
           touch dist/client/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist/client
 
