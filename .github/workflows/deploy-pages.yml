@@ -30,7 +30,8 @@ jobs:
       # here instead: prefix the exported HTML's root-absolute asset URLs.
       - name: Rewrite asset paths for GitHub Pages subpath
         run: |
-          sed -i 's#"/_next/#"/${{ github.event.repository.name }}/_next/#g' dist/client/index.html dist/client/404.html
+          # Client references in the RSC payload carry an "m" prefix ("m/_next/...").
+          sed -i -E 's#"(m?)/_next/#"\1/${{ github.event.repository.name }}/_next/#g' dist/client/index.html dist/client/404.html
           touch dist/client/.nojekyll
       - uses: actions/upload-pages-artifact@v5
         with:
