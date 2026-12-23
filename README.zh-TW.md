@@ -1,4 +1,4 @@
-# 夜曲輿圖
+# 夜曲地圖集
 
 [English](README.md) · **繁體中文**
 
@@ -73,7 +73,7 @@
 
 ## 作品如何製作
 
-《夜曲輿圖》直接以 Three.js 與 TypeScript 打造，外層使用 React 與 Next.js，並由 Vite 建置。建築、地形、水體、植被與居民都在瀏覽器中即時生成，沒有使用任何第三方模型、貼圖、角色或系列作品素材。
+《夜曲地圖集》直接以 Three.js 與 TypeScript 打造，外層使用 React 與 Next.js，並由 Vite 建置。建築、地形、水體、植被與居民都在瀏覽器中即時生成，沒有使用任何第三方模型、貼圖、角色或系列作品素材。
 
 Shader、Instancing、距離串流、世界重建流程與生成器版本紀錄，請見[實作說明](docs/implementation-notes.zh-TW.md)。
 
